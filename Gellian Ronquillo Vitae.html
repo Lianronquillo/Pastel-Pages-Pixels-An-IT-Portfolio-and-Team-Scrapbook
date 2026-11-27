@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gellian Mae Ronquillo</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&display=swap');
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #f5f3e7;
+      background-image: 
+        linear-gradient(to right, rgba(0,0,0,0.05) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(0,0,0,0.05) 1px, transparent 1px);
+      background-size: 40px 40px;
+      font-family: 'Kalam', cursive; /* ✅ Fixed handwritten font */
+      color: #333;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 30px;
+      background: #fffef7;
+      border: 2px solid #d6bfa3;
+      border-radius: 12px;
+      box-shadow: 5px 5px 15px rgba(0,0,0,0.1);
+      background-image: repeating-linear-gradient(
+        to bottom,
+        #fffef7,
+        #fffef7 28px,
+        #f4e7cf 29px
+      );
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 25px;
+      position: relative;
+    }
+
+    .header img {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      border: 4px solid #caa0ff;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    .header h1 {
+      font-size: 2.2rem;
+      margin: 15px 0 5px;
+      color: rgb(127, 78, 156);
+      font-weight: 700;
+    }
+
+    .header h2 {
+      font-size: 1.5rem;
+      margin: 0;
+      color: #555;
+    }
+
+    .section {
+      margin: 30px 0;
+      padding: 15px;
+      background: #fffdf5;
+      border-left: 6px solid #d1a4ee;
+      border-radius: 6px;
+      box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .section h3 {
+      margin-top: 0;
+      font-size: 1.5rem;
+      color: rgb(127, 78, 156);
+      margin-bottom: 10px;
+      font-weight: 700;
+    }
+
+    .section p, .section li, .section h4 {
+      font-size: 1.05rem;
+      line-height: 1.6;
+    }
+
+    .experience ul, .skills ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+
+    .skills ul li, .experience ul li, .contact p {
+      margin-bottom: 8px;
+    }
+
+  /* Sticky Note Style */
+    .sticky {
+      background: #e0c3ff;
+      padding: 15px;
+      width: 250px;
+      position: relative;
+      transform: rotate(-2deg);
+      margin: 20px auto;
+      box-shadow: 2px 2px 8px rgba(0,0,0,0.2);
+      border: 1px solid #caa0ff;
+    }
+
+    .sticky::before {
+      content: "";
+      position: absolute;
+      top: -10px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 50px;
+      height: 15px;
+      background: #754396;
+      border-radius: 2px;
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 20px;
+      font-size: 0.9rem;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <!-- HEADER -->
+    <div class="header">
+          <div class="header">
+      <img src="Images/gel.jpeg" alt="Irish Mae Aguilar">
+
+      <h1>Gellian Mae</h1>
+      <h2>Ronquillo</h2>
+    </div>
+
+    <!-- ABOUT -->
+    <div class="sticky">
+      <b>ABOUT ME</b><br>
+      ✏️ Hi! I’m a 2nd-year Information Technology student at City College of Calamba. 
+      I’m an easygoing and curious person who loves exploring how technology works 
+      and finding creative ways to solve problems. I enjoy learning new things, 
+      especially when it comes to web design and coding.
+    </div>
+
+    <!-- EDUCATION -->
+    <div class="section">
+      <h3>📘 EDUCATION</h3>
+      <p><b>Senior High School (ICT Strand)</b> – Completed (2022–2024)<br>
+      <b>BS Information Technology</b> – Currently studying</p>
+    </div>
+
+    <!-- CAREER OBJECTIVE -->
+    <div class="section experience">
+      <h3>📖 CAREER OBJECTIVE</h3>
+      <h4>📝 To gain valuable experience in the field of Information Technology by applying my curiosity, creativity, and teamwork skills in a dynamic environment that encourages growth and learning.</h4>
+    </div>
+     <!-- EXPERIENCE -->
+    <div class="section experience">
+      <h3>📖 EXPERIENCES RELATED TO MY PROGRAM</h3>
+      <h4>📝 Web Designing (2025)</h4>
+      <ul>
+        <li>Created a simple HTML website about myself.</li>
+        <li>Built a teammates’ profile site — challenging, but rewarding.</li>
+      </ul>
+      <h4>📝 Object-Oriented Programming (2025)</h4>
+      <ul>
+        <li>Developed a Java ordering system with teammates — some functions didn’t work, but I learned a lot in the process.</li>
+      </ul>
+    </div>
+
+    <!-- SKILLS -->
+    <div class="section skills">
+      <h3>📌 SKILLS</h3>
+      <ul>
+        <li>Web Programming</li>
+        <li>Web Layout Design</li>
+        <li>Database Management (MySQL)</li>
+        <li>Documentation</li>
+        <li>Attention to Detail</li>
+      </ul>
+    </div>
+
+    <!-- CONTACT -->
+    <div class="section contact">
+      <h3>📞 CONTACT</h3>
+      <p>0991 546 4424</p>
+      <p>gronquillo@ccc.edu.ph</p>
+      <p>San Cristobal, Calamba City, Laguna</p>
+    </div>
+
+    <div class="footer">
+      © 2025 Gellian Mae Ronquillo
+    </div>
+
+  </div>
+</body>
+</html>

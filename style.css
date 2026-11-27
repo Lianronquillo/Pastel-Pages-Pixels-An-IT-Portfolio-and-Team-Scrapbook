@@ -1,0 +1,106 @@
+body{
+    background-image:url("background.jfif");
+    background-size: cover;
+    background-repeat: no repeat;
+    background-attachment: fixed;
+    background-position: center;
+    padding-bottom: 50px; /* Adjust this value to match the height of your footer */
+    margin: 0;
+}
+h1{
+    color:#fdfdfd;
+}
+h2{
+  color:rgb(67, 40, 83);
+}
+p{
+    color:#fefdff; 
+}
+h4 {
+  color:#333
+}
+.member-card a {
+    color: #663399; /* not blue, use purple */
+    border: 1px solid #7360a1; /* light purple border */
+    border-radius: 5px; /* round box */
+    padding: 5px 10px;
+    text-decoration: none;
+    display: inline-block;
+}
+.member-card a:hover {
+    background-color: #D8BFD8;
+}
+header {
+    text-align: center;
+}
+.members {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+.member-card {
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    width: 200px;
+    display: flex;
+    flex-direction: column;
+}
+.member-card a {
+    margin-top: auto;
+}
+.member-card img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+  
+    
+}
+.title-box {
+  padding: 10px;               /* space inside the box */
+  background-color:#a08ec9;   /* light gray background */
+  border: 2px solid #8b7fb8;   /* fixed border */
+  border-radius: 8px;         /* rounded corners */
+  box-shadow: 0 4px 8px;
+  margin: 80px 0 40px; /* space from navigation */
+  text-align: center;
+  display: inline-block;
+
+}
+  nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: flex-end; /* aligns items to the right */
+  gap: 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #333;
+  padding: 10px 15px;
+  background-color: #eee;
+  border-radius: 5px;
+  transition: background-color 0.3s;
+}
+
+nav ul li a:hover {
+  background-color: #ddd;
+}
+
+footer {
+   
+   position: fixed;
+  bottom: 0; 
+  left: 0; 
+  width: 100%; 
+  background-color:#caa0ff;
+  color: white; 
+  text-align: center; 
+  padding: 10px 0;
+}

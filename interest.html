@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Interest</title>
+  <style>
+    @font-face {
+      font-family: 'ShadowsIntoLight';
+      src: url('fonts/ShadowsIntoLight-Regular.ttf');
+    }
+
+    body {
+      font-family: 'ShadowsIntoLight', cursive;
+      margin: 0;
+      padding: 0;
+      background-color: #f5f3e7; /* beige base */
+      background-image:
+        linear-gradient(to right, rgba(0,0,0,0.05) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(0,0,0,0.05) 1px, transparent 1px);
+      background-size: 40px 40px; /* grid spacing */
+      padding-bottom: 50px;
+    }
+
+    nav {
+      position: sticky;
+      top: 0;
+      width: 100%;
+      background: linear-gradient(to bottom, #caa0ff, #F8F5E8);
+      padding: 20px 0;
+      text-align: right;
+      z-index: 100;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      padding: 10px 15px;
+      font-weight: bold;
+    }
+
+    nav a.active {
+      text-decoration: underline;
+    }
+
+    nav a:hover {
+      color: yellow;
+    }
+
+    .imageStyle {
+      display: block;
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      margin: 150px auto 30px;
+    }
+
+    /* Lavender list style */
+    td ul {
+      list-style-type: disc; /* bullet type */
+      color: #a978ff; /* bullet color */
+      font-size: 20px;
+      margin-top: -10px; /* lift text upward */
+      padding-left: 20px;
+      text-align: center;
+    }
+
+    td li {
+      color: #5a4b7a; /* text color */
+      font-weight: bold;
+    }
+
+    footer {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      background-color: #caa0ff;
+      color: white;
+      text-align: center;
+      padding: 10px 0;
+    }
+
+    /* Falling hearts animation */
+    .heart {
+      position: fixed;
+      top: -10px;
+      color: #caa0ff;
+      font-size: 20px;
+      opacity: 0.8;
+      animation: fall linear forwards;
+      z-index: 9999;
+      filter: drop-shadow(0 0 4px rgba(200,160,255,0.7));
+    }
+
+    @keyframes fall {
+      to {
+        transform: translateY(110vh) rotate(360deg);
+        opacity: 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <a href="home.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="interest.html" class="active">Interest</a>
+  </nav>
+
+  <table border="0" cellpadding="0" cellspacing="0"
+    style="width: 75%; height: 70%; border-collapse: collapse; text-align: center; margin: 50px auto;">
+    <tr>
+      <td><img class="imageStyle" src="Images/ferd.jpeg" alt="John Ferdie Catindoy" /></td>
+      <td><img class="imageStyle" src="Images/reyn.jpg" alt="Reynalyn Cornelio" /></td>
+      <td><img class="imageStyle" src="Images/shaina.jpeg" alt="Shaina Mae Enriquez" /></td>
+      <td><img class="imageStyle" src="Images/gel.jpg" alt="Gellian Mae Ronquillo" /></td>
+      <td><img class="imageStyle" src="Images/irish.jpeg" alt="Irish Mae Aguilar" /></td>
+    </tr>
+    <tr>
+      <td><ul><li>Drawing</li></ul></td>
+      <td><ul><li>Programming</li></ul></td>
+      <td><ul><li>Music</li></ul></td>
+      <td><ul><li>Watching musicals</li></ul></td>
+      <td><ul><li>Traveling</li></ul></td>
+    </tr>
+    <tr>
+      <td><ul><li>Crochet</li></ul></td>
+      <td><ul><li>History of things</li></ul></td>
+      <td><ul><li>Exploring new things</li></ul></td>
+      <td><ul><li>Interior Design</li></ul></td>
+      <td><ul><li>Reading Webtoon</li></ul></td>
+    </tr>
+     <tr>
+      <td><ul><li>Music</li></ul></td>
+      <td><ul><li>Badminton</li></ul></td>
+      <td><ul><li>Reading</li></ul></td>
+      <td><ul><li>Reading Wattpad</li></ul></td>
+      <td><ul><li>Watching Movies</li></ul></td>
+    </tr>
+         <tr>
+      <td><ul><li>Reading Manhwa</li></ul></td>
+      <td><ul><li>Baking</li></ul></td>
+      <td><ul><li>Badminton</li></ul></td>
+      <td><ul><li>Dancing</li></ul></td>
+      <td><ul><li>Eating</li></ul></td>
+    </tr>
+
+  </table>
+
+  <footer>
+    <p><span id="year"></span> &copy; 2025 Group Portfolio</p>
+  </footer>
+
+  <script>
+    function createHeart() {
+      const heart = document.createElement('span');
+      heart.textContent = '💜';
+      heart.classList.add('heart');
+      document.body.appendChild(heart);
+
+      heart.style.left = Math.random() * 100 + 'vw';
+      heart.style.animationDuration = (5 + Math.random() * 5) + 's';
+      heart.style.fontSize = (15 + Math.random() * 20) + 'px';
+      heart.style.opacity = (0.5 + Math.random() * 0.5);
+
+      setTimeout(() => {
+        heart.remove();
+      }, 10000);
+    }
+
+    setInterval(createHeart, 300);
+  </script>
+</body>
+</html>

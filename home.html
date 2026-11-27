@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Home</title>
+  <link rel="stylesheet" type="text/css" href="homedesign.css">
+  <style>
+    @font-face {
+      font-family: 'ShadowsIntoLight';
+      src: url('fonts/ShadowsIntoLight-Regular.ttf');
+    }
+
+    body { 
+      font-family: 'ShadowsIntoLight', cursive;
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      background-color: #f5f3e7;
+      background-image:
+        linear-gradient(to right, rgba(0,0,0,0.05) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(0,0,0,0.05) 1px, transparent 1px);
+      background-size: 40px 40px;
+      background-attachment: fixed;
+      overflow: hidden;
+    }
+
+    nav {
+      position: sticky;
+      top: 0;
+      width: 100%;
+      background:linear-gradient(to bottom,#caa0ff, #F8F5E8);
+      padding: 20px 0;
+      text-align: right;
+      z-index: 100;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      padding: 10px 15px;
+      font-weight: bold;
+    }
+
+    nav a.active {
+      text-decoration: underline;
+    }
+
+    nav a:hover {
+      color: yellow;
+    }
+
+    .content {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      height: 80vh;
+      position: relative;
+    }
+
+    .image_position {
+      position: relative;
+      width: 450px;
+      margin-bottom: 40px;
+      text-align: center;
+    }
+
+    .image_position img {
+      width: 100%;
+      display: block;
+      mix-blend-mode: multiply;
+    }
+
+    .image_position .title {
+      border-radius: 10px;
+      position: absolute;
+      top: 55%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      font-size: 40px;
+      color: rgb(253, 253, 253);
+      font-family: 'ShadowsIntoLight', cursive;
+      margin: 0;
+      z-index: 1;
+    }
+
+    .center-box {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 500px;
+      line-height: 1.8;
+      font-size: 20px;
+
+    }
+
+    .image_body {
+      width: 200%;
+      display: block;
+      mix-blend-mode: multiply;
+      z-index: 1;
+    }
+
+    h5 {
+      background-color: #f3f1d7;
+      border-radius: 10px;
+      padding: 15px;
+      width: 300px;
+      font-family: 'ShadowsIntoLight', cursive;
+      text-align: center;
+      position: absolute;
+      top: 45%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+    }
+
+
+    .flower, .flower1 {
+      position: absolute;
+      bottom: -60px;
+      width: 400px;
+      z-index: -1;
+      opacity: 0.9;
+    }
+
+    .flower { left: 0; }
+    .flower1 { right: 0; transform: scaleX(-1); }
+
+    /* Falling hearts animation */
+    .heart {
+      position: fixed;
+      top: -10px;
+      color: #caa0ff;
+      font-size: 20px;
+      opacity: 0.8;
+      animation: fall linear forwards;
+      z-index: 9999;
+      filter: drop-shadow(0 0 4px rgba(200,160,255,0.7));
+    }
+
+    @keyframes fall {
+      to {
+        transform: translateY(110vh) rotate(360deg);
+        opacity: 0;
+      }
+    }
+
+    footer {
+       position: fixed;
+  bottom: 0; 
+  left: 0; 
+  width: 100%; 
+  background-color:#caa0ff;
+  color: white; 
+  text-align: center; 
+  padding: 10px 0;
+    }
+  </style>
+</head>
+
+<body>
+  <nav>
+    <a href="home.html" class="active">Home</a>
+    <a href="about.html">About</a>
+    <a href="interest.html">Interest</a>
+  </nav>
+
+  <div class="content">
+    <div class="image_position">
+      <img src="Style/t_design.png" alt="purple rectangle with butterfly and leaves beside its border">
+      <h1 class="title">OUR TEAM</h1>
+    </div>
+
+    <div class="center-box">
+      <img class="image_body" src="Style/body_design.png" alt="beige box with design">
+      <h5>
+        Our project revolves around us—the website developers and designers. <br>
+        This website will introduce us, including our interests, hobbies, etc. <br>
+        This website has navigators; feel free to use and click them to know more about us.
+      </h5>
+    </div>
+
+    <img class="flower" src="Style/flower.png" alt="flower border left">
+    <img class="flower1" src="Style/flower1.png" alt="flower border right">
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Group Portfolio</p>
+  </footer>
+
+  <script>
+    function createHeart() {
+      const heart = document.createElement('span');
+      heart.textContent = '💜';
+      heart.classList.add('heart');
+      document.body.appendChild(heart);
+
+      // Random horizontal position & animation duration
+      heart.style.left = Math.random() * 100 + 'vw';
+      heart.style.animationDuration = (5 + Math.random() * 5) + 's';
+      heart.style.fontSize = (15 + Math.random() * 20) + 'px';
+      heart.style.opacity = (0.5 + Math.random() * 0.5);
+
+      // Remove heart after falling
+      setTimeout(() => {
+        heart.remove();
+      }, 10000);
+    }
+
+    setInterval(createHeart, 300);
+  </script>
+</body>
+</html>

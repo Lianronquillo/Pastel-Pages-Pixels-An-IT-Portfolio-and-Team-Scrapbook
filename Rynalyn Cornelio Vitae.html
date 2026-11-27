@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reynalyn Cornelio</title>
+
+  <!-- ✅ Correct link: removed wrong href -->
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&display=swap');
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Kalam', cursive;
+      background-color: #f5f3e7; /* beige base */
+      background-image:
+        linear-gradient(to right, rgba(0,0,0,0.05) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(0,0,0,0.05) 1px, transparent 1px);
+      background-size: 40px 40px; /* grid spacing */
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 30px;
+      background: #fffef7;
+      border: 2px solid #d6bfa3;
+      border-radius: 12px;
+      box-shadow: 5px 5px 15px rgba(0,0,0,0.1);
+      background-image: repeating-linear-gradient(
+        to bottom,
+        #fffef7,
+        #fffef7 28px,
+        #f4e7cf 29px
+      );
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 25px;
+    }
+
+    .header img {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      border: 4px solid #caa0ff;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    .header h1 {
+      font-size: 2rem;
+      margin: 15px 0 5px;
+      color: rgb(127, 78, 156);
+    }
+
+    .header h2 {
+      font-size: 1.5rem;
+      margin: 0;
+      color: #555;
+    }
+
+    .section {
+      margin: 30px 0;
+      padding: 15px;
+      background: #fffdf5;
+      border-left: 6px solid #d1a4ee;
+      border-radius: 6px;
+      box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .section h3 {
+      margin-top: 0;
+      font-size: 1.4rem;
+      color: rgb(127, 78, 156);
+      margin-bottom: 10px;
+    }
+
+    /* 💜 Purple list style */
+    ul {
+      list-style-type: none;
+      padding-left: 0;
+    }
+
+    ul li {
+      position: relative;
+      padding-left: 25px;
+      margin-bottom: 8px;
+    }
+
+    ul li::before {
+      content: "💜";
+      position: absolute;
+      left: 0;
+      top: 0;
+    }
+
+    /* Sticky Note Style */
+    .sticky {
+      background: #e0c3ff;
+      padding: 15px;
+      width: 250px;
+      position: relative;
+      transform: rotate(-2deg);
+      margin: 20px auto;
+      box-shadow: 2px 2px 8px rgba(0,0,0,0.2);
+      border: 1px solid #caa0ff;
+    }
+
+    .sticky::before {
+      content: "";
+      position: absolute;
+      top: -10px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 50px;
+      height: 15px;
+      background: #754396;
+      border-radius: 2px;
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 20px;
+      font-size: 0.9rem;
+      color: #777;
+    }
+
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <!-- HEADER -->
+
+    <div class="header">
+      <img src="Images/reyn.jpeg" alt="Irish Mae Aguilar">
+    <h1>Reynalyn</h1>
+      <h2>Cornelio</h2>
+    </div>
+
+    <!-- Sticky note for About -->
+    <div class="sticky">
+      <b>ABOUT ME</b><br>
+      ✏️ A college student, currently a sophomore taking a Bachelor of Science in Information Technology at City College of Calamba.  
+      I like how challenging it is—it pushes me every day. I'm interested in web designing and database management systems.
+    </div>
+
+    <!-- EDUCATION -->
+    <div class="section">
+      <h3>📘 EDUCATION</h3>
+      <p><b>Bachelor of Science in Information Technology</b><br>
+         City College of Calamba (2023 - Present)</p>
+    </div>
+
+    <!-- EXPERIENCE -->
+    <div class="section experience">
+      <h3>📖 EXPERIENCES RELATED TO MY PROGRAM</h3>
+      <h4>📝 Web Designing (2025)</h4>
+      <ul>
+        <li>Created a simple HTML website about myself.</li>
+        <li>Built a teammates’ profile site — challenging, but rewarding.</li>
+      </ul>
+      <h4>📝 Object-Oriented Programming (2025)</h4>
+      <ul>
+        <li>Developed a Java ordering system with teammates — some functions didn’t work, but I learned a lot in the process.</li>
+      </ul>
+    </div>
+
+    <!-- SKILLS -->
+    <div class="section skills">
+      <h3>📌 SKILLS</h3>
+      <ul>
+        <li>Web programming</li>
+        <li>Web layout design</li>
+        <li>Database management (MySQL)</li>
+        <li>Documentation</li>
+        <li>Attention to detail</li>
+      </ul>
+    </div>
+
+    <!-- CONTACT -->
+    <div class="section contact">
+      <h3>📞 CONTACT</h3>
+      <p>📱 0963 707 4736</p>
+      <p>📧 rdcornelio@ccc.edu.ph</p>
+      <p>📍 Halang, Calamba City, Laguna</p>
+    </div>
+
+    <div class="footer">
+      © 2025 Reynalyn Cornelio 
+    </div>
+
+  </div>
+</body>
+</html>
